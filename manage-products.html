@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>إدارة المنتجات | ST STORE</title><link rel="stylesheet" href="style.css"><link rel="icon" type="image/png" href="assets/st-logo.png">
+</head>
+<body>
+<div id="st-page-loader" class="st-loader" aria-hidden="true"><div class="st-loader-core"><div class="st-loader-ring"></div><img src="assets/st-logo.png" alt="ST"><span>ST STORE</span><small>جاري تجهيز الصفحة...</small></div></div>
+<header class="topbar"><a class="brand" href="index.html"><img src="assets/st-logo.png" alt="ST"><span>ST <b>STORE</b></span></a>
+<nav><a href="index.html">الرئيسية</a><a href="scripts.html">السكربتات</a><a href="maps.html">المابات</a><a href="bots.html">بوتات ديسكورد</a><a href="vehicles.html">السيارات</a><a href="support.html">الدعم</a><a class="active" href="manage-products.html">إدارة المنتجات</a></nav>
+<div class="top-actions"><button class="menu-btn" onclick="toggleMenu()">☰</button></div></header>
+<main class="category-page">
+<div class="page-hero"><span class="eyebrow">ST STORE / CONTROL PANEL</span><h1>إدارة <em>المنتجات</em></h1><p>أضف منتجاتك وصورها وأسعارها، ثم اعرضها في واجهة المتجر.</p></div>
+<div class="manager-layout">
+<form id="product-form" class="manager-form">
+<h2>إضافة منتج جديد</h2>
+<label for="p-name">اسم المنتج</label><input id="p-name" required maxlength="70" placeholder="مثال: سكربت شرطة متطور">
+<label for="p-category">القسم</label><select id="p-category" required><option value="scripts">سكربتات FiveM</option><option value="maps">المابات</option><option value="bots">بوتات Discord</option><option value="vehicles">السيارات</option><option value="other">أخرى</option></select>
+<label for="p-price">السعر بالدولار</label><input id="p-price" type="number" min="0" step="0.01" required placeholder="مثال: 15">
+<label for="p-description">وصف المنتج</label><textarea id="p-description" rows="3" maxlength="240" placeholder="اكتب وصفاً مختصراً للمنتج"></textarea>
+<label for="p-image">صورة المنتج</label><input id="p-image" type="file" accept="image/png,image/jpeg,image/webp">
+<div class="manager-preview" id="image-preview"><span>معاينة صورة المنتج</span></div>
+<button class="btn primary" type="submit">＋ إضافة المنتج إلى المتجر</button>
+<p class="manager-note">ملاحظة: هذه اللوحة تحفظ المنتجات في هذا المتصفح فقط. لجعل المنتجات تظهر لكل الزوار ومن أجهزة مختلفة، يلزم ربط قاعدة بيانات وخادم للموقع.</p>
+</form>
+<section class="manager-products"><div class="manager-products-head"><h2>منتجاتك المضافة</h2><span id="product-total">0 منتج</span></div><div id="managed-list" class="managed-list"><p class="empty">لم تضف أي منتجات بعد.</p></div></section>
+</div>
+</main>
+<footer><a class="brand" href="index.html"><img src="assets/st-logo.png" alt=""><span>ST <b>STORE</b></span></a><p>© 2026 ST STORE</p></footer>
+<div class="toast" id="toast"></div><script src="app.js"></script>
+</body></html>
